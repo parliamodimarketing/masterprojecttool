@@ -1,16 +1,19 @@
-# Management Toolkit | TAM · SAM · SOM
+# Management Toolkit | Parliamo di Marketing
 
-Strumento didattico interattivo di Barbara Lorenzini – Parliamo di Marketing.
+Risorse didattiche interattive indipendenti di Barbara Lorenzini.
 
-## Utilizzo
-Aprire `index.html` in un browser. Non richiede installazione o database. I dati iniziali sono esempi illustrativi, non rilevazioni di mercato. Il modello è una stima semplificata: documentare le fonti e verificare le ipotesi prima di utilizzare i risultati in un business plan.
+## Strumenti disponibili
 
-## Pubblicazione su GitHub Pages
-1. Estrarre lo ZIP.
-2. Caricare `index.html` e `README.md` nella radice del repository.
-3. Confermare con **Commit changes**.
-4. Aprire **Settings > Pages**, scegliere **Deploy from a branch**, selezionare il branch `main` (o quello predefinito) e `/ (root)`, quindi **Save**.
-5. Aprire l'indirizzo pubblicato indicato nella sezione Pages.
+- `index.html`: homepage della libreria.
+- `tam-sam-som.html`: dimensionamento del mercato, calcolo bottom-up semplificato.
+- `idea-screening.html`: confronto ponderato di tre opportunità, con note sulle evidenze e decisione finale.
 
-## Materiali
-Risorsa didattica indipendente, non ufficiale BBS. Non caricare dati personali o materiali riservati nel repository pubblico. Il codice non è accompagnato da una licenza open source.
+I file funzionano in un browser senza installazioni o database. Gli esempi sono simulati. I risultati vanno verificati e documentati; i dati inseriti non vengono inviati a server e non sono salvati automaticamente.
+
+## Aggiornamento di GitHub Pages
+
+Estrarre lo ZIP e caricare tutti e quattro i file nella radice del repository `masterprojecttool` (branch `main`), sostituendo `index.html` e `README.md` già presenti. Confermare con **Commit changes**. Se Pages è già attivo, non occorre riconfigurarlo. Il sito si aggiorna dopo il deployment. Se non è attivo: Settings > Pages > Deploy from a branch > main > / (root) > Save.
+
+## Diritti
+
+Materiale didattico indipendente. Nessuna licenza open source è concessa tramite questo README. I modelli di calcolo e scoring sono spiegati a fini didattici.
